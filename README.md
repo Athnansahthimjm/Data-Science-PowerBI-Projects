@@ -1,4 +1,4 @@
-# Data-Science-PowerBI
+# Data-Science-PowerBI Projects
 Interactive Power BI dashboards with data cleaning in Power Query, DAX measures and business insights
 # Power BI Dashboard Portfolio
 By [Athnan Sahthi mjm]
